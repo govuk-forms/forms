@@ -62,8 +62,9 @@ ___
 
 #### ‘Create a form’ task list page - showing the new optional task 
 
-<img alt="Description. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list.png" width="500">
-**Description of the image and changes made:**  
+<img alt="Admin: create a form new optional task. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list.png" width="500">
+
+**Description of the create a form task list screenshot:**  
 
 The screenshot shows the ‘Create a form’ screen with the list of tasks that can be completed when making a form. 
 
@@ -75,8 +76,9 @@ This link is followed by the grey background ‘Optional’ tag.
 
 #### ‘Create a form’ task list page - showing additional content where save and return task is marked complete 
 
-<img alt="Description. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list-options.png" width="300">
-**Description of the image and changes made:**  
+<img alt="Admin: create a form new optional task with completed content. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list-options.png" width="300">
+
+**Description of the task content change:**  
 
 This screenshot shows the ‘Optional tasks’ section with the new save and return task marked as ‘Completed’. The task link now has content below reading: 
 
