@@ -60,6 +60,30 @@ ___
 
 ### Admin: Form creator journey  
 
+#### ‘Create a form’ task list page - showing the new optional task 
+
+<img alt="Description. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list.png" width="500">
+**Description of the image and changes made:**  
+
+The screenshot shows the ‘Create a form’ screen with the list of tasks that can be completed when making a form. 
+
+A new ‘optional’ task has been added to the ‘Optional tasks’ section under section ‘1. Create your form’. The new task link reads: 
+
+> Give people the option to save their progress and return later
+
+This link is followed by the grey background ‘Optional’ tag. 
+
+#### ‘Create a form’ task list page - showing additional content where save and return task is marked complete 
+
+<img alt="Description. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list-options.png" width="300">
+**Description of the image and changes made:**  
+
+This screenshot shows the ‘Optional tasks’ section with the new save and return task marked as ‘Completed’. The task link now has content below reading: 
+
+> You cannot turn this off after you’ve made the form live
+
+We wanted this content to show only when save and return has been turned on for a form, as it conveys some important information about the limitation of what can be done with this feature after it is turned on for the form. The content is also shown on the screen to turn the feature on, but we wanted to highlight it on the task list too to draw attention to it without form creators editing later needing to go into the page before realising it cannot be turned off.  
+
 
 
 ### Runner: Form filler journey  
