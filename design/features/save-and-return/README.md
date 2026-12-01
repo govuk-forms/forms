@@ -86,7 +86,22 @@ This screenshot shows the ‘Optional tasks’ section with the new save and ret
 
 We wanted this content to show only when save and return has been turned on for a form, as it conveys some important information about the limitation of what can be done with this feature after it is turned on for the form. The content is also shown on the screen to turn the feature on, but we wanted to highlight it on the task list too to draw attention to it without form creators editing later needing to go into the page before realising it cannot be turned off.  
 
+#### ‘Give people the option to save their progress and return later’ page 
 
+<img alt="Admin: give people the option to save their progress activation page. Screenshot" src="screenshots-v1/2026-11-30-admin-give-option-save-and-return.png" width="500">
+
+**Description of the new task page screenshot:**  
+
+
+
+#### ‘Give people the option to save their progress and return later’ question - option selected and disabled   
+
+<img alt="Admin: give people the option to save their progress activated and disabled. Screenshot" src="screenshots-v1/2026-11-30-admin-give-option-save-and-return-disabled.png" width="500">
+
+**Description of the task option screenshot:**  
+
+
+___  
 
 ### Runner: Form filler journey  
 
