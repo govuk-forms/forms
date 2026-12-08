@@ -74,6 +74,17 @@ A new ‘optional’ task has been added to the ‘Optional tasks’ section und
 
 This link is followed by the grey background ‘Optional’ tag. 
 
+
+#### Success banner - save and return option has been turned on   
+
+<img alt="Admin banner: people will have the option to save their progress and return later. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-success-activated-save-and-return.png" width="500">
+
+This green success banner appears when the form creator has turned on save and return and pressed the save and continue button. It appears on the task list: 
+
+> People will have the option to save their progress and return later  
+
+
+
 #### ‘Create a form’ task list page - showing additional content where save and return task is marked complete 
 
 <img alt="Admin: create a form new optional task with completed content. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list-options.png" width="500">
