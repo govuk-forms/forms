@@ -107,7 +107,11 @@ The guidance says:
 > If they do not return, we will delete their saved progress after 30 days. 
 > 
 > See what signing in with GOV.UK One Login looks like (opens in a new tab)
-> 
+
+This link will take form creators to the GOV.UK One Login documentation site so they can read and see the high level journey their form fillers will take when saving or returning to a saved form.  
+
+The page continues: 
+
 > **If you change or archive your form**
 > 
 > If you make changes to your form, people will go back to the start of the form when they return. They’ll need to answer any new questions, and any where you’ve changed the question type.
