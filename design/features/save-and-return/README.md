@@ -195,8 +195,7 @@ ___
 
 #### ‘Your progress has been saved’  
 
-<img alt="Runner: your progress has been saved. Screenshot" src="screenshots-v1/2026-11-30-runner-form-has-been-saved.png
-" width="500">
+<img alt="Runner: your progress has been saved. Screenshot" src="screenshots-v1/2026-11-30-runner-form-has-been-saved.png" width="500">
 
 **Description of your progress has been saved page screenshot:**  
 
@@ -205,8 +204,7 @@ ___
 
 #### ‘Your progress has been saved’ email   
 
-<img alt="Runner: your progress has been saved email. Screenshot" src="screenshots-v1/2026-11-30-email.png.png
-" width="500">
+<img alt="Runner: your progress has been saved email. Screenshot" src="screenshots-v1/2026-11-30-email.png" width="500">
 
 **Description of your progress has been saved email screenshot:**  
 
