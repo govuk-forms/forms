@@ -81,6 +81,8 @@ This link is followed by the grey background ‘Optional’ tag.
 
 This green success banner appears when the form creator has turned on save and return and pressed the save and continue button. It appears on the task list: 
 
+> **Success**
+> 
 > People will have the option to save their progress and return later  
 
 
