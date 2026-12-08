@@ -92,6 +92,47 @@ We wanted this content to show only when save and return has been turned on for 
 
 **Description of the new task page screenshot:**  
 
+This page has guidance for form creators to help them decide if they should use ‘save and return’ for their form. It includes detail about what the feature does, how it will work for form fillers and what the current limitations are and why they might not want to use it.  
+
+The guidance says:  
+
+> You can add a ‘Save and exit’ link to each question page, except pages at the start and end of the form.
+> 
+> **How it works for people filling in your form**
+> 
+> People need to sign in with GOV.UK One Login to save their progress. This makes sure that only the person who saved the answers can get back to them. If they do not have a GOV.UK One Login, they’ll be asked to create one when they select ‘Save and exit’. 
+> 
+> We then email them a link so they can continue filling in the form later. When they return, they can either continue where they left off or start again.
+> 
+> If they do not return, we will delete their saved progress after 30 days. 
+> 
+> See what signing in with GOV.UK One Login looks like (opens in a new tab)
+> 
+> **If you change or archive your form**
+> 
+> If you make changes to your form, people will go back to the start of the form when they return. They’ll need to answer any new questions, and any where you’ve changed the question type.
+> 
+> If you archive your form, people will lose any answers they've saved. 
+> 
+> **When you might not want to use this**
+> 
+> It might not work well if people fill in your form on behalf of someone else, for example as a representative or as part of their job. This is because:
+> 
+> - people can only save one set of answers for each form at a time, so they could mix up different people's answers
+> - saved answers are linked to their own GOV.UK One Login, which may use a personal email address, so they could keep access to someone else's information for up to 30 days
+
+Below the guidance content is a question for the form creator to turn the feature on. 
+
+> Do you want to give people the option to save their progress?
+
+It has some hint text adding additional limitations. 
+
+> You cannot turn this off after you’ve made the form live
+
+To keep in line with other optional features similar within the platforms form creation journey we have used a checkbox component to turn the feature on or off. The checkbox says: 
+
+> Give people the option to save their progress and return later
+
 
 
 #### ‘Give people the option to save their progress and return later’ question - option selected and disabled   
@@ -100,6 +141,9 @@ We wanted this content to show only when save and return has been turned on for 
 
 **Description of the task option screenshot:**  
 
+The pages action question, “Do you want to give people the option to save their progress?”, is still visible but since the feature has been turned on and the form made live the checkbox, “Give people the option to save their progress and return later”, is now disabled. Making the box outline, checkmark and text grey to indicate that it is disabled and no longer interactive. 
+
+The team chose to remove the ability to turn the save and return feature off for MVP to simplify the development and allow the feature to be released quicker. It especially made sense to do this first as there were still a few outstanding questions around how implementation and journeys would work.  
 
 ___  
 
