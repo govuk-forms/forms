@@ -192,6 +192,14 @@ ___
 
 
 
+#### ‘Use GOV.UK One Login to save your progress’ - already signed in to One Login
+
+<img alt="Runner: use current GOV.UK One Login to save your progress. Screenshot" src="screenshots-v1/2026-11-30-runner-use-current-OL-to-save.png" width="500">
+
+**Description of using current signed in to GOV.UK One Login to save progress screenshot:**  
+
+
+
 
 #### ‘Your progress has been saved’  
 
