@@ -13,9 +13,12 @@ Date updated: *2026-12-27*
   - [As-is](#as-is)
   - [To-be](#to-be)
 - [Key decisions](#key-decisions)
-- [Designs and implementation](#designs-and-implementation)
-  - [Admin: Form creator journey](#admin-form-creator-journey)
-  - [Runner: Form filler journey](#runner-form-filler-journey)
+- [Admin designs and implementation: Form creator journey](#admin-designs-and-implementation-form-creator-journey)
+- [Runner designs and implementation: Form filler journeys](#runner-designs-and-implementation-form-filler-journeys)
+  - [Form filler saves their form: happy path](#form-filler-saves-their-form-happy-path)
+  - [Form filler saves their form: signed in path](#form-filler-saves-their-form-signed-in-path)
+  - [Form filler tries to save their form: signed in unhappy paths](#form-filler-tries-to-save-their-form-signed-in-unhappy-paths)
+  - [Form filler continue a saved form: happy path](#form-filler-continue-a-saved-form-happy-path)
 - [Research](#research)
 
 ___
@@ -56,11 +59,9 @@ There were several decisions made by the team that were either to allow earlier 
 
 ___   
 
-## Designs and implementation    
+## Admin designs and implementation: Form creator journey  
 
-### Admin: Form creator journey  
-
-#### ‘Create a form’ task list page - showing the new optional task 
+### ‘Create a form’ task list page - showing the new optional task 
 
 <img alt="Admin: create a form new optional task. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list.png" width="500">
 
@@ -87,7 +88,7 @@ This green success banner appears when the form creator has turned on save and r
 
 
 
-#### ‘Create a form’ task list page - showing additional content where save and return task is marked complete 
+### ‘Create a form’ task list page - showing additional content where save and return task is marked complete 
 
 <img alt="Admin: create a form new optional task with completed content. Screenshot" src="screenshots-v1/2026-11-30-admin-create-form-task-list-options.png" width="500">
 
@@ -99,7 +100,7 @@ This screenshot shows the ‘Optional tasks’ section with the new save and ret
 
 We wanted this content to show only when save and return has been turned on for a form, as it conveys some important information about the limitation of what can be done with this feature after it is turned on for the form. The content is also shown on the screen to turn the feature on, but we wanted to highlight it on the task list too to draw attention to it without form creators editing later needing to go into the page before realising it cannot be turned off.  
 
-#### ‘Give people the option to save their progress and return later’ page 
+### ‘Give people the option to save their progress and return later’ page 
 
 <img alt="Admin: give people the option to save their progress activation page. Screenshot" src="screenshots-v1/2026-11-30-admin-give-option-save-and-return.png" width="500">
 
@@ -162,9 +163,12 @@ The pages action question, “Do you want to give people the option to save thei
 
 The team chose to remove the ability to turn the save and return feature off for MVP to simplify the development and allow the feature to be released quicker. It especially made sense to do this first as there were still a few outstanding questions around how implementation and journeys would work.  
 
+
 ___  
 
-### Runner: Form filler journey  
+## Runner designs and implementation: Form filler journeys  
+
+### Form filler saves their form: happy path Form  
 
 #### ‘Do you want to start a new form?’
 
@@ -192,14 +196,6 @@ ___
 
 
 
-#### ‘Use GOV.UK One Login to save your progress’ - already signed in to One Login
-
-<img alt="Runner: use current GOV.UK One Login to save your progress. Screenshot" src="screenshots-v1/2026-11-30-runner-use-current-OL-to-save.png" width="500">
-
-**Description of using current signed in to GOV.UK One Login to save progress screenshot:**  
-
-
-
 
 #### ‘Your progress has been saved’  
 
@@ -216,6 +212,87 @@ ___
 
 **Description of your progress has been saved email screenshot:**  
 
+
+
+
+
+
+### Form filler saves their form: signed in path  
+
+#### ‘Use GOV.UK One Login to save your progress’ - already signed in to One Login
+
+<img alt="Runner: use current GOV.UK One Login to save your progress. Screenshot" src="screenshots-v1/2026-11-30-runner-use-current-OL-to-save.png" width="500">
+
+**Description of using current signed in to GOV.UK One Login to save progress screenshot:**  
+
+
+
+
+#### ‘Sign in to a different GOV.UK One Login’ - you have been signed out
+
+<img alt="Runner: sign in to a different GOV.UK One Login. Screenshot" src="screenshots-v1/2026-11-30-runner-signin-to-different-OL-signed-out.png" width="500">
+
+**Description of sign in to a different GOV.UK One Login screenshot:**  
+
+
+
+
+### Form filler tries to save their form: signed in unhappy paths
+
+#### ‘You already have a saved version of this form’  
+
+<img alt="Runner: you already have a saved version of this form. Screenshot" src="screenshots-v1/2026-11-30-runner-existing-saved-form.png" width="500">
+
+**Description of you already have a saved version of this form screenshot:**  
+
+
+
+
+#### ‘You have made changes since you last saved this form’ - sign out via One Login header link
+
+<img alt="Runner: you have made changes since you last saved this form. Screenshot" src="screenshots-v1/2026-11-30-runner-changes-since-last-save.png" width="500">
+
+**Description of you have made changes since you last saved this form screenshot:**  
+
+
+
+
+### Form filler continue a saved form: happy path  
+
+#### ‘Sign in to your GOV.UK One Login’  
+
+<img alt="Runner: sign in to your GOV.UK One Login. Screenshot" src="screenshots-v1/2026-11-30-runner-signin-to-OL-return.png" width="500">
+
+**Description of sign in to your GOV.UK One Login screenshot:**  
+
+
+
+
+#### ‘Your form has been submitted’ - saved from completed and submitted   
+
+<img alt="Runner: your form has been submitted. Screenshot" src="screenshots-v1/2026-11-30-runner-confirmation-example.png" width="500">
+
+**Description of your form has been submitted screenshot:**  
+
+
+
+
+### Form filler continue a saved form: unhappy path  
+
+#### ‘We could not find your saved form’  
+
+<img alt="Runner: we could not find your saved form. Screenshot" src="screenshots-v1/2026-11-30-runner-could-not-find-saved-form.png" width="500">
+
+**Description of we could not find your saved form screenshot:**  
+
+
+
+
+#### ‘Sign in to your GOV.UK One Login’ - you have been signed out    
+
+<img alt="Runner: sign in to your GOV.UK One Login. Screenshot" src="screenshots-v1/2026-11-30-runner-signin-to-OL-signed-out.png" width="500">
+
+**Description of sign in to your GOV.UK One Login screenshot:**  
 
 
 
