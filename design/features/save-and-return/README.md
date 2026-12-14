@@ -176,7 +176,17 @@ ___
 
 **Description of the new first form question screenshot:**  
 
+When ‘save and return’ has been activated on a form any form filler who comes to start it will now be presented with this new question screen. It reads:  
 
+> ••Do you want to start a new form?••
+>
+> Option 1: Yes, start a new form
+> Option 2: No, continue filling in a saved form
+> Option 2 radio hint: You’ll need to sign in to your GOV.UK One Login
+
+This is followed by the green ‘continue’ button.  
+
+If the form filler is returning to a previously saved form via the link in the email they will not be shown this question screen, as we can make the assumption that they are trying to continue an existing save.  
 
 
 #### Example of a question page in a form with ‘save and return’ enabled  
@@ -185,6 +195,7 @@ ___
 
 **Description of a question page screenshot:**  
 
+This is an example of what the question screens within the form will look like to form fillers. This example is a ‘What is your name?’ question with single line of text input above the usual green ‘continue’ button. To the right of the green button is a new ‘save and exit’ button that would only appear if ‘save and ’ is activated on this form.  
 
 
 
@@ -194,7 +205,17 @@ ___
 
 **Description of use One Login to save your progress page screenshot:**  
 
+This screen helps explain to form fillers what will happen if they continue to save their form, and how we use GOV.UK One Login in order to make this function work. It reads: 
 
+> ••Use GOV.UK One Login to save your progress••
+>
+> We’ll email you a link so you can continue filling in the form when you’re ready.
+> 
+> We’ll send it to the email address you use to sign in with GOV.UK One Login.
+> 
+> We’ll delete your saved form after 30 days.
+
+It ends with a green ‘continue to GOV.UK One Login’ button. Once the form filler continues they are taken through the GOV.UK One Login creation or sign in journey, depending on their choice. This part of the journey sits outside of GOV.UK Forms, handing them form filler out and back between the two platforms.  
 
 
 #### ‘Your progress has been saved’  
@@ -203,7 +224,19 @@ ___
 
 **Description of your progress has been saved page screenshot:**  
 
+After a form filler has signed in to their GOV.UK One Login they are returned to this screen where we are able to confirm that the save was successful. It provides some additional information about how long we will keep their saved form data and gives them the opportunity to continue their form again from here or sign out of their One Login.  
 
+The pages header now shows the ‘GOV.UK One Login’ link and ‘sign out’ option in the blue GOV.UK header noting that the form filler is signed in and can use this to sign out if required. The screen reads: 
+
+> ••Your progress has been saved••
+>
+> We’ve sent a link to [email@domain.com] so you can continue filling in the form when you are ready. This is the email address you use to sign in with GOV.UK One Login.
+> 
+> We’ll delete your saved form on [deletion date].
+
+It has a green button, ‘Continue filling the form’, to allow the form filler to continue their form from the next unanswered question. 
+
+Beneath is a grey button, ‘Sign out of GOV.UK One Login’, that lets them sign out of GOV.UK One Login if they still want to exit their current session of the form knowing that they can return to complete it later via the email link.  
 
 
 #### ‘Your progress has been saved’ email   
@@ -212,9 +245,27 @@ ___
 
 **Description of your progress has been saved email screenshot:**  
 
+This is the email that form fillers receive once they have saved a form. The subject line reads: 
 
+> [Form name]: your progress has been saved
 
+The body contains similar information to the ‘your progress has been saved’ screen. 
 
+> You saved your progress for the form: [form name] 
+> 
+> Use this link to continue filling in the form: 
+> [spell out url in full]
+> 
+> You’ll need to sign in with GOV.UK One Login.
+> 
+> We’ll delete your saved form on [deletion date].
+> 
+> > You cannot reply to this email. Use the contact details below if you need help with your form.
+>
+> ••Contact details••  
+> [forms contact details] 
+
+The link in the body will take the form filler back to the form they saved and take them directly to the GOV.UK One Login journey to sign them back in before being able to continue.  
 
 
 ### Form filler saves their form: signed in path  
