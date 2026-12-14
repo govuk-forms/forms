@@ -276,7 +276,25 @@ The link in the body will take the form filler back to the form they saved and t
 
 **Description of using current signed in to GOV.UK One Login to save progress screenshot:**  
 
+This screen is the alternative version of where we tell form fillers what will happen if they continue to save their form, and how we use GOV.UK One Login in order to make this function work. This version shows that the form filler is already signed in to GOV.UK One Login, playing back the email associated and asks them if they want to use it to save their form. It reads: 
 
+> **Use GOV.UK One Login to save your progress**
+>
+> We’ll email you a link so you can continue filling in the form when you’re ready.
+> 
+> We’ll send it to the email address you use to sign in with GOV.UK One Login: example.name@gmail.com.
+> 
+> We’ll delete your saved form after 30 days.
+
+Next is the pages question: 
+
+> **Do you want to continue with this GOV.UK One Login?**
+>
+> Option 1: Yes
+> Option 2: No, sign out and use a different GOV.UK One Login
+> Option 2 radio hint: You can sign in again without losing your answers
+
+It ends with a green ‘continue to GOV.UK One Login’ button. The options either continue to saving the form or sign the user out before taking them to the next ‘sign in to a different GOV.UK One Login’.  
 
 
 #### ‘Sign in to a different GOV.UK One Login’ - you have been signed out
@@ -285,7 +303,23 @@ The link in the body will take the form filler back to the form they saved and t
 
 **Description of sign in to a different GOV.UK One Login screenshot:**  
 
+This screen shows that the form filler has chosen to sign in to a different GOV.UK One Login and has signed them out of the previous One Login in between screens. There is a green success banner at the top of the page: 
 
+> **Success**
+>
+> You have been signed out
+
+This is followed by a similar sign in screen informing form fillers of how we use their One Login to send the email and how long we store their data. The page reads: 
+
+> **Sign in to a different GOV.UK One Login**
+>
+> We’ll email you a link so you can continue filling in the form when you're ready.
+> 
+> We’ll send it to the email address you use to sign in with GOV.UK One Login.
+> 
+> We’ll delete your saved form after 30 days.
+
+It ends with a green ‘continue’ button that takes the form filler into the GOV.UK One Login flow before returning them to GOV.UK Forms.  
 
 
 ### Form filler tries to save their form: signed in unhappy paths
