@@ -178,7 +178,7 @@ ___
 
 When ‘save and return’ has been activated on a form any form filler who comes to start it will now be presented with this new question screen. It reads:  
 
-> ••Do you want to start a new form?••
+> **Do you want to start a new form?**
 >
 > Option 1: Yes, start a new form
 > Option 2: No, continue filling in a saved form
@@ -207,7 +207,7 @@ This is an example of what the question screens within the form will look like t
 
 This screen helps explain to form fillers what will happen if they continue to save their form, and how we use GOV.UK One Login in order to make this function work. It reads: 
 
-> ••Use GOV.UK One Login to save your progress••
+> **Use GOV.UK One Login to save your progress**
 >
 > We’ll email you a link so you can continue filling in the form when you’re ready.
 > 
@@ -228,7 +228,7 @@ After a form filler has signed in to their GOV.UK One Login they are returned to
 
 The pages header now shows the ‘GOV.UK One Login’ link and ‘sign out’ option in the blue GOV.UK header noting that the form filler is signed in and can use this to sign out if required. The screen reads: 
 
-> ••Your progress has been saved••
+> **Your progress has been saved**
 >
 > We’ve sent a link to [email@domain.com] so you can continue filling in the form when you are ready. This is the email address you use to sign in with GOV.UK One Login.
 > 
@@ -262,7 +262,7 @@ The body contains similar information to the ‘your progress has been saved’ 
 > 
 > > You cannot reply to this email. Use the contact details below if you need help with your form.
 >
-> ••Contact details••  
+> **Contact details**  
 > [forms contact details] 
 
 The link in the body will take the form filler back to the form they saved and take them directly to the GOV.UK One Login journey to sign them back in before being able to continue.  
