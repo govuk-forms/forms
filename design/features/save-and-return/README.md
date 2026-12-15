@@ -330,7 +330,20 @@ It ends with a green ‘continue’ button that takes the form filler into the G
 
 **Description of you already have a saved version of this form screenshot:**  
 
+This screen is what form fillers will see if they try to save a form that they already have an existing version of. This is required as in the first release we will only be able to support one form save per form per GOV.UK One Login. It acts as a check to make sure the form filler is aware and has the option to decide what they want to do. It reads: 
 
+> **You already have a saved version of this form**
+>
+> You last saved this form at 12:32pm on 6 May 2026.
+
+And has the confirmation question with two radio options: 
+
+> Do you want to replace the saved version?
+>
+> Option 1: Yes, replace the saved version
+> Option 2: No, return to the form without saving
+
+It ends with a green ‘continue’ button. If the form filler chooses to replace the saved version they are taken to the successful saved screen and will receive a new email. If they choose to not replace it they will be taken back into the form to the next unanswered question.  
 
 
 #### ‘You have made changes since you last saved this form’ - sign out via One Login header link
@@ -339,7 +352,28 @@ It ends with a green ‘continue’ button that takes the form filler into the G
 
 **Description of you have made changes since you last saved this form screenshot:**  
 
+This screen appears when a form filler tries to sign out of GOV.UK One Login using the ‘sign out’ link in the GOV.UK header and they have answered more questions since the last time the form was saved. We want to make sure that form fillers are aware of what the action of signing out means in terms of the form itself, and that they will lose the newly answered questions if they choose not to save it. 
 
+The page plays back the last time the form was saved with a question to confirm the intended outcome. It reads: 
+
+> **You have made changes since you last saved this form**
+>
+> You last saved this form at 12:32pm on 6 May 2026.
+
+The confirmation question has three options for the form filler to choose from, it reads: 
+
+> **Do you want to replace the saved version?**
+>
+> Option 1: Yes, replace the saved version
+> Option 2: No, sign out without saving
+> separator: or
+> Option 3: Continue filling in the form
+
+It ends with a green ‘continue’ button. 
+
+If they select to replace the saved version they are taken to the form saved confirmation screen with the option to sign out of GOV.UK One Login from there.  
+If the choose to continue signing out without saving they are then taken to the GOV.UK One Login sign out journey, and end screen.  
+If they choose to continue filling the form they are taken back to the next unanswered question.  
 
 
 ### Form filler continue a saved form: happy path  
