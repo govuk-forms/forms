@@ -19,6 +19,7 @@ Date updated: *2026-12-27*
   - [Form filler saves their form: signed in path](#form-filler-saves-their-form-signed-in-path)
   - [Form filler tries to save their form: signed in unhappy paths](#form-filler-tries-to-save-their-form-signed-in-unhappy-paths)
   - [Form filler continue a saved form: happy path](#form-filler-continue-a-saved-form-happy-path)
+  - [Form filler continue a saved form: unhappy path](#form-filler-continue-a-saved-form-unhappy-path)  
 - [Research](#research)
 
 ___
@@ -416,7 +417,29 @@ The page then shows the forms ‘what happens next’ content added before finis
 
 **Description of we could not find your saved form screenshot:**  
 
+This screen shows what form fillers will see if GOV.UK Forms was unable to find a saved version of the current form saved against the current GOV.UK One Login signed in. It explains a few reasons that they might be seeing this screen, playing back the currently signed in email with a question to choose how they want to proceed. The page reads: 
 
+> **We could not find your saved form**
+>
+> This could be because: 
+> 
+> - you saved your progress using a different GOV.UK One Login
+> - it has been more than 30 days since you saved the form
+> - you did not save your progress for this form
+> 
+> You’re signed into GOV.UK One Login with the email address example.name@gmail.com.
+
+The question ends the page with two options for the form filler to select from. 
+
+> **Do you want to start a new form?**
+>
+> Option 1: Yes, start a new form
+> Option 2: No, sign in with a different GOV.UK One Login
+
+With the first option returning them to the start of the form, keeping them signed in.   
+The second option will redirect them to the ‘sign in to your GOV.UK One Login’ screen, signing them out in the background, in order to sign in to another GOV.UK One Login. 
+
+This question is followed by a green ‘continue’ button.   
 
 
 #### ‘Sign in to your GOV.UK One Login’ - you have been signed out    
@@ -425,8 +448,11 @@ The page then shows the forms ‘what happens next’ content added before finis
 
 **Description of sign in to your GOV.UK One Login screenshot:**  
 
+This is an alternative version of the ‘sign in to your GOV.UK One Login’ screen. With the same content over all, but because they have been signed out in the background the pagee now shows a green success banner at the top of the screen. It reads: 
 
-
+> **Success**
+>
+> You have been signed out 
 
 ___   
 
