@@ -384,7 +384,15 @@ If they choose to continue filling the form they are taken back to the next unan
 
 **Description of sign in to your GOV.UK One Login screenshot:**  
 
+This screen is the initial sign in page when a form filler either chooses to continue a saved form from the first page or uses the link from the email sent to them. It is used to help set the scene and trigger events for GOV.UK One Login to start a session within the GOV.UK Forms platform. It reads: 
 
+> **Sign in to your GOV.UK One Login**
+>
+> We use GOV.UK One Login to keep your information secure.
+>
+> Sign in to your GOV.UK One Login to continue filling in your saved form.
+
+It ends with a green ‘continue to GOV.UK One Login’ button. Once pressed they are then taken to the GOV.UK One Login flow before being returned to their saved GOV.UK Forms form.  
 
 
 #### ‘Your form has been submitted’ - saved from completed and submitted   
@@ -393,7 +401,11 @@ If they choose to continue filling the form they are taken back to the next unan
 
 **Description of your form has been submitted screenshot:**  
 
+This is an example of a confirmation screen after the form filler has gone on to complete their previously saved form. They are currently signed in to GOV.UK One Login here, as can be seen by the GOV.UK One Login link and sign out in the GOV.UK header.  
 
+The page shows a standard confirmation screen with the green box and h1 content, “Your form has been submitted”, and reference number content, “Your form reference number is: HF74KGTH”. 
+
+The page then shows the forms ‘what happens next’ content added before finishing with a new grey ‘sign out of GOV.UK One Login’ button that triggers a hand over to One Login to sign the user out before showing them the One Login standard signed out screen.  
 
 
 ### Form filler continue a saved form: unhappy path  
